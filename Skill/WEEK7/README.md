@@ -62,25 +62,4 @@ Passes the input tokens through the model to obtain logits.
 Converts raw logits into probability values.
 
 ### 5. Top-K Prediction
-Selects and displays the most probable next tokens.
-
-## 📝 Sample Experiments
-
-**Experiment 1:**
-
-Prompt:
-`The capital of France is`
-
-Finds the Top-10 probable next tokens.
-
-**Experiment 2:**
-
-Prompt:
-`Water boils at 100 degrees`
-
-Finds the Top-5 probable next tokens.
-
-**Experiment 3:**
-
-Prompt:
-`Once upon
+Selects and displays the most probable next tokens
